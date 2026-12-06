@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 16:03 UTC+8",
+  "updated_at": "2026-12-06 15:50 UTC+8",
   "profile": {
     "login": "danielgzd",
     "name": "daniel.gzd",
     "followers": 1,
     "following": 10,
-    "public_repos": 70
+    "public_repos": 71
   },
   "repositories": [
     {
@@ -145,7 +145,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-05T02:23:25Z",
+      "pushed_at": "2026-12-06T01:36:05Z",
       "created_at": "2026-02-15T14:52:24Z"
     },
     {
@@ -194,7 +194,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-04T01:14:21Z",
+      "pushed_at": "2026-12-05T08:03:41Z",
       "created_at": "2026-10-30T03:29:13Z"
     },
     {
@@ -208,7 +208,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-05T07:34:42Z",
+      "pushed_at": "2026-12-06T07:21:46Z",
       "created_at": "2024-05-27T12:40:53Z"
     },
     {
@@ -378,6 +378,20 @@
       "archived": false,
       "pushed_at": "2025-07-11T14:54:18Z",
       "created_at": "2023-08-19T02:20:39Z"
+    },
+    {
+      "name": "img-bed",
+      "html_url": "https://github.com/danielgzd/img-bed",
+      "description": "Obsidian 图床",
+      "fork": false,
+      "language": null,
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "pushed_at": "2026-12-06T04:14:20Z",
+      "created_at": "2026-12-06T04:13:05Z"
     },
     {
       "name": "ios-tiktok-ipa",
@@ -670,7 +684,7 @@
       "forks_count": 1,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-05T06:46:02Z",
+      "pushed_at": "2026-12-06T06:33:19Z",
       "created_at": "2026-01-07T12:20:37Z"
     },
     {
@@ -747,7 +761,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-04T04:27:18Z",
+      "pushed_at": "2026-12-05T12:07:28Z",
       "created_at": "2026-06-15T15:17:15Z"
     },
     {
@@ -1004,45 +1018,13 @@
     }
   ],
   "contributions": {
-    "totalCommitContributions": 758,
+    "totalCommitContributions": 762,
     "totalIssueContributions": 2,
     "totalPullRequestContributions": 1,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 776,
+      "totalContributions": 781,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "date": "2025-11-30",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-01",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-02",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-03",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-04",
-              "contributionCount": 2
-            },
-            {
-              "date": "2025-12-05",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-06",
-              "contributionCount": 0
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -2703,7 +2685,15 @@
             },
             {
               "date": "2026-12-05",
-              "contributionCount": 1
+              "contributionCount": 2
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-06",
+              "contributionCount": 4
             }
           ]
         }
@@ -2711,6 +2701,6 @@
     }
   },
   "contributions_status": "ok",
-  "contributions_updated_at": "2026-12-05 16:03 UTC+8",
+  "contributions_updated_at": "2026-12-06 15:50 UTC+8",
   "contributions_source": "public-actions"
 }

@@ -8,7 +8,7 @@
 
 | 探索方向 | 自有项目数 | Fork 数 | 可核查的依据 |
 | --- | ---: | ---: | --- |
-| 其他探索 | 4 | 2 | [a-share-swing-strategy-review-20261115](https://github.com/danielgzd/a-share-swing-strategy-review-20261115), [GNotion](https://github.com/danielgzd/GNotion), [idea](https://github.com/danielgzd/idea), [LocalMind](https://github.com/danielgzd/LocalMind) |
+| 其他探索 | 5 | 2 | [a-share-swing-strategy-review-20261115](https://github.com/danielgzd/a-share-swing-strategy-review-20261115), [GNotion](https://github.com/danielgzd/GNotion), [idea](https://github.com/danielgzd/idea), [img-bed](https://github.com/danielgzd/img-bed) |
 | Apple 生态与效率工具 | 3 | 7 | [DeviceMapping](https://github.com/danielgzd/DeviceMapping), [LumaCapture](https://github.com/danielgzd/LumaCapture), [MarkdownTextTool](https://github.com/danielgzd/MarkdownTextTool), [BaiduNetdiskPlugin-macOS](https://github.com/danielgzd/BaiduNetdiskPlugin-macOS) |
 | 影音与数字生活 | 0 | 7 | [BaiduPCS-Go](https://github.com/danielgzd/BaiduPCS-Go), [cicada](https://github.com/danielgzd/cicada), [listen1_chrome_extension](https://github.com/danielgzd/listen1_chrome_extension), [Live](https://github.com/danielgzd/Live) |
 | 网络与自托管 | 3 | 16 | [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP), [Cloudflare-SpeedTest-BestIP-For-iStoreOS](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP-For-iStoreOS), [proxy-rules](https://github.com/danielgzd/proxy-rules), [better-cloudflare-ip](https://github.com/danielgzd/better-cloudflare-ip) |

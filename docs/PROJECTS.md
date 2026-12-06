@@ -9,6 +9,7 @@
 | [a-share-swing-strategy-review-20261115](https://github.com/danielgzd/a-share-swing-strategy-review-20261115) | 自有 | — | 0 | A股摆动策略验证结论：原版与局部修正指标、风险审计和对比图表（仅报告，无源码与原始数据） |
 | [GNotion](https://github.com/danielgzd/GNotion) | 自有 | — | 0 | 暂无公开描述 |
 | [idea](https://github.com/danielgzd/idea) | 自有 | — | 0 | 暂无公开描述 |
+| [img-bed](https://github.com/danielgzd/img-bed) | 自有 | — | 0 | Obsidian 图床 |
 | [LocalMind](https://github.com/danielgzd/LocalMind) | 自有 | — | 0 | 暂无公开描述 |
 | [ddgksf2013](https://github.com/danielgzd/ddgksf2013) | Fork | — | 0 | 暂无公开描述 |
 | [sparkle](https://github.com/danielgzd/sparkle) | Fork | TypeScript | 0 | :electron: Another Mihomo GUI. (🛠building...) |
