@@ -58,11 +58,11 @@
 | 自有项目合计（公开 + 私有，不含首页与 Fork） | 21 |
 | 私有项目近 365 天默认分支提交（所有作者） | 60 |
 | 近一年公开贡献 | 781 |
-| 近一年 Commit 贡献 | 762 |
+| 近一年 Commit 贡献 | 764 |
 | 近一年 PR / Issue / Review 贡献 | 1 / 2 / 0 |
-| 近一年有贡献的天数 | 209 |
+| 近一年有贡献的天数 | 210 |
 
-贡献快照时间：2026-12-06 15:50 UTC+8
+贡献快照时间：2026-12-07 16:36 UTC+8
 
 ![公开自有项目语言分布](assets/languages.svg)
 
@@ -85,14 +85,14 @@
 
 ## 最近更新
 
-- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-06 · TypeScript
-- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-06 · JavaScript
+- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-07 · TypeScript
+- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-07 · JavaScript
+- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-07 · Python
+- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-06 · JavaScript
 - [img-bed](https://github.com/danielgzd/img-bed) · 2026-12-06 · —
-- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-06 · Python
-- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-05 · JavaScript
 
 ---
 
-<sub>公开数据更新于 2026-12-06 15:50 UTC+8 · 每日自动整理 · MIT License</sub>
+<sub>公开数据更新于 2026-12-07 16:36 UTC+8 · 每日自动整理 · MIT License</sub>
 
 <sub>访客徽章来自第三方，记录图片请求次数，受缓存影响，并非独立访客数。私有项目仅发布项目名称、基本介绍与月度活动，源码保持私有。</sub>
