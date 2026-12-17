@@ -45,24 +45,24 @@
 
 | 指标 | 当前快照 |
 | :--- | ---: |
-| 公开仓库（包含本首页） | 73 |
+| 公开仓库（包含本首页） | 74 |
 | 公开自有非 Fork 项目（不含首页） | 14 |
-| Fork 探索仓库 | 58 |
+| Fork 探索仓库 | 59 |
 | 公开自有项目获得 Star | 5 |
 | 公开自有项目被 Fork | 2 |
 | Followers / Following | 1 / 10 |
 | 公开自有项目已归档 | 0 |
 | 公开自有项目开放 Issue + PR | 0 |
 | 私有项目（已纳入展示） | 8 |
-| 已统计仓库合计（公开 + 私有） | 81 |
+| 已统计仓库合计（公开 + 私有） | 82 |
 | 自有项目合计（公开 + 私有，不含首页与 Fork） | 22 |
 | 私有项目近 365 天默认分支提交（所有作者） | 60 |
-| 近一年公开贡献 | 811 |
-| 近一年 Commit 贡献 | 792 |
+| 近一年公开贡献 | 815 |
+| 近一年 Commit 贡献 | 795 |
 | 近一年 PR / Issue / Review 贡献 | 1 / 2 / 0 |
-| 近一年有贡献的天数 | 219 |
+| 近一年有贡献的天数 | 220 |
 
-贡献快照时间：2026-12-16 19:48 UTC+8
+贡献快照时间：2026-12-17 14:09 UTC+8
 
 ![公开自有项目语言分布](assets/languages.svg)
 
@@ -72,7 +72,7 @@
 
 | 方向 | 公开自有项目 | Fork 收藏 | 私有项目 |
 | :--- | ---: | ---: | ---: |
-| 其他探索 | 5 | 3 | 1 |
+| 其他探索 | 5 | 4 | 1 |
 | Apple 生态与效率工具 | 3 | 7 | 3 |
 | 影音与数字生活 | 0 | 7 | 0 |
 | 网络与自托管 | 3 | 16 | 2 |
@@ -85,14 +85,14 @@
 
 ## 最近更新
 
-- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-16 · JavaScript
-- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-16 · Python
-- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-16 · TypeScript
-- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-15 · JavaScript
-- [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) · 2026-12-15 · Python
+- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-17 · TypeScript
+- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-17 · JavaScript
+- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-17 · Python
+- [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) · 2026-12-16 · Python
+- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-16 · JavaScript
 
 ---
 
-<sub>公开数据更新于 2026-12-16 19:48 UTC+8 · 每日自动整理 · MIT License</sub>
+<sub>公开数据更新于 2026-12-17 14:09 UTC+8 · 每日自动整理 · MIT License</sub>
 
 <sub>访客徽章来自第三方，记录图片请求次数，受缓存影响，并非独立访客数。私有项目仅发布项目名称、基本介绍与月度活动，源码保持私有。</sub>

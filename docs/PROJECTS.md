@@ -11,6 +11,7 @@
 | [idea](https://github.com/danielgzd/idea) | 自有 | — | 0 | 暂无公开描述 |
 | [img-bed](https://github.com/danielgzd/img-bed) | 自有 | — | 0 | Obsidian 图床 |
 | [LocalMind](https://github.com/danielgzd/LocalMind) | 自有 | — | 0 | 暂无公开描述 |
+| [bhtwitter](https://github.com/danielgzd/bhtwitter) | Fork | — | 0 | Awesome tweak for Twitter |
 | [ddgksf2013](https://github.com/danielgzd/ddgksf2013) | Fork | — | 0 | 暂无公开描述 |
 | [Hentai-Park](https://github.com/danielgzd/Hentai-Park) | Fork | — | 0 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 &#124; Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
 | [sparkle](https://github.com/danielgzd/sparkle) | Fork | TypeScript | 0 | :electron: Another Mihomo GUI. (🛠building...) |
