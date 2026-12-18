@@ -14,6 +14,7 @@
 | [bhtwitter](https://github.com/danielgzd/bhtwitter) | Fork | — | 0 | Awesome tweak for Twitter |
 | [ddgksf2013](https://github.com/danielgzd/ddgksf2013) | Fork | — | 0 | 暂无公开描述 |
 | [Hentai-Park](https://github.com/danielgzd/Hentai-Park) | Fork | — | 0 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 &#124; Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| [siri-llm](https://github.com/danielgzd/siri-llm) | Fork | — | 0 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
 | [sparkle](https://github.com/danielgzd/sparkle) | Fork | TypeScript | 0 | :electron: Another Mihomo GUI. (🛠building...) |
 
 ## Apple 生态与效率工具

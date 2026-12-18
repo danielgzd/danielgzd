@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 14:09 UTC+8",
+  "updated_at": "2026-12-18 13:38 UTC+8",
   "profile": {
     "login": "danielgzd",
     "name": "daniel.gzd",
     "followers": 1,
     "following": 10,
-    "public_repos": 74
+    "public_repos": 75
   },
   "repositories": [
     {
@@ -159,7 +159,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-17T01:22:56Z",
+      "pushed_at": "2026-12-17T23:30:31Z",
       "created_at": "2026-02-15T14:52:24Z"
     },
     {
@@ -208,7 +208,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-16T11:48:15Z",
+      "pushed_at": "2026-12-17T06:09:24Z",
       "created_at": "2026-10-30T03:29:13Z"
     },
     {
@@ -222,7 +222,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-17T05:44:12Z",
+      "pushed_at": "2026-12-18T05:09:45Z",
       "created_at": "2024-05-27T12:40:53Z"
     },
     {
@@ -712,7 +712,7 @@
       "forks_count": 1,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-17T05:08:21Z",
+      "pushed_at": "2026-12-18T04:41:14Z",
       "created_at": "2026-01-07T12:20:37Z"
     },
     {
@@ -789,7 +789,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-16T14:30:43Z",
+      "pushed_at": "2026-12-17T09:58:48Z",
       "created_at": "2026-06-15T15:17:15Z"
     },
     {
@@ -847,6 +847,20 @@
       "archived": false,
       "pushed_at": "2024-08-13T13:20:40Z",
       "created_at": "2024-04-16T07:40:33Z"
+    },
+    {
+      "name": "siri-llm",
+      "html_url": "https://github.com/danielgzd/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "fork": true,
+      "language": null,
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "archived": false,
+      "pushed_at": "2026-12-17T06:43:43Z",
+      "created_at": "2026-12-17T10:56:25Z"
     },
     {
       "name": "Software-Designer",
@@ -999,7 +1013,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "archived": false,
-      "pushed_at": "2026-12-16T16:05:49Z",
+      "pushed_at": "2026-12-17T16:05:55Z",
       "created_at": "2026-12-12T07:48:52Z"
     },
     {
@@ -1060,12 +1074,12 @@
     }
   ],
   "contributions": {
-    "totalCommitContributions": 795,
+    "totalCommitContributions": 798,
     "totalIssueContributions": 2,
     "totalPullRequestContributions": 1,
     "totalPullRequestReviewContributions": 0,
     "contributionCalendar": {
-      "totalContributions": 815,
+      "totalContributions": 819,
       "weeks": [
         {
           "contributionDays": [
@@ -2751,6 +2765,10 @@
             },
             {
               "date": "2026-12-17",
+              "contributionCount": 4
+            },
+            {
+              "date": "2026-12-18",
               "contributionCount": 1
             }
           ]
@@ -2759,6 +2777,6 @@
     }
   },
   "contributions_status": "ok",
-  "contributions_updated_at": "2026-12-17 14:09 UTC+8",
+  "contributions_updated_at": "2026-12-18 13:38 UTC+8",
   "contributions_source": "public-actions"
 }
