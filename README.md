@@ -49,7 +49,7 @@
 | 公开自有非 Fork 项目（不含首页） | 14 |
 | Fork 探索仓库 | 60 |
 | 公开自有项目获得 Star | 5 |
-| 公开自有项目被 Fork | 2 |
+| 公开自有项目被 Fork | 1 |
 | Followers / Following | 1 / 10 |
 | 公开自有项目已归档 | 0 |
 | 公开自有项目开放 Issue + PR | 0 |
@@ -57,12 +57,12 @@
 | 已统计仓库合计（公开 + 私有） | 83 |
 | 自有项目合计（公开 + 私有，不含首页与 Fork） | 22 |
 | 私有项目近 365 天默认分支提交（所有作者） | 60 |
-| 近一年公开贡献 | 822 |
-| 近一年 Commit 贡献 | 801 |
+| 近一年公开贡献 | 826 |
+| 近一年 Commit 贡献 | 805 |
 | 近一年 PR / Issue / Review 贡献 | 1 / 2 / 0 |
-| 近一年有贡献的天数 | 222 |
+| 近一年有贡献的天数 | 223 |
 
-贡献快照时间：2026-12-19 13:28 UTC+8
+贡献快照时间：2026-12-20 13:19 UTC+8
 
 ![公开自有项目语言分布](assets/languages.svg)
 
@@ -85,14 +85,14 @@
 
 ## 最近更新
 
-- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-19 · TypeScript
-- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-19 · JavaScript
-- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-18 · Python
-- [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) · 2026-12-18 · Python
-- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-18 · JavaScript
+- [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-20 · TypeScript
+- [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-20 · JavaScript
+- [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-19 · Python
+- [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) · 2026-12-19 · Python
+- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-19 · JavaScript
 
 ---
 
-<sub>公开数据更新于 2026-12-19 13:28 UTC+8 · 每日自动整理 · MIT License</sub>
+<sub>公开数据更新于 2026-12-20 13:19 UTC+8 · 每日自动整理 · MIT License</sub>
 
 <sub>访客徽章来自第三方，记录图片请求次数，受缓存影响，并非独立访客数。私有项目仅发布项目名称、基本介绍与月度活动，源码保持私有。</sub>
