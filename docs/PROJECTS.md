@@ -17,6 +17,30 @@
 | [siri-llm](https://github.com/danielgzd/siri-llm) | Fork | — | 0 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
 | [sparkle](https://github.com/danielgzd/sparkle) | Fork | TypeScript | 0 | :electron: Another Mihomo GUI. (🛠building...) |
 
+## 自动化与日常脚本
+
+| 项目 | 类型 | 主语言 | Star | 简介 |
+| --- | --- | --- | ---: | --- |
+| [MyAutoScript](https://github.com/danielgzd/MyAutoScript) | 自有 | JavaScript | 0 | 把重复操作交给自动化脚本。 |
+| [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) | 自有 | Python | 0 | WorkBuddy 多账号每日签到与脱敏统计；凭据留在服务器，GitHub 仅存源码和日报 |
+| [all-api-hub](https://github.com/danielgzd/all-api-hub) | Fork | — | 0 | All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management &#124; 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理 |
+| [dailycheckin](https://github.com/danielgzd/dailycheckin) | Fork | Python | 0 | 基于「Docker」/「青龙面板」/「群晖」的每日签到脚本（支持多账号）签到列表: ｜爱奇艺｜全民K歌｜有道云笔记｜百度贴吧｜Bilibili｜V2EX｜AcFun｜什么值得买｜阿里云盘｜i茅台申购｜小米运动｜百度搜索资源平台｜恩山论坛｜奥拉星｜ |
+| [JD](https://github.com/danielgzd/JD) | Fork | — | 0 | 已转战Docker。此库仅用于代码的研究学习。佛系同步大佬云库，仅用于测试云函数适配。禁止传播！ |
+| [jd-assistant](https://github.com/danielgzd/jd-assistant) | Fork | — | 0 | 京东抢购助手：包含登录，查询商品库存/价格，添加/清空购物车，抢购商品(下单)，查询订单等功能 |
+| [jd_docker](https://github.com/danielgzd/jd_docker) | Fork | Shell | 0 | 借用的github账号，仅用查看环境变量文档与教程，反馈issue使用 |
+| [jd_seckill](https://github.com/danielgzd/jd_seckill) | Fork | — | 1 | 京东茅台抢购，不支持其他商品！愿大家与黄牛站在同一个起跑线，公平的参与这场抢茅大赛。 |
+| [JD_tencent_scf](https://github.com/danielgzd/JD_tencent_scf) | Fork | JavaScript | 0 | 自用京东JS脚本，已加入助力池；支持【青龙】、【腾讯云函数】、【elecV2P】；低调使用，请勿fork！！！ |
+| [jdpro](https://github.com/danielgzd/jdpro) | Fork | JavaScript | 0 | 青龙脚本库 |
+| [My-Actions](https://github.com/danielgzd/My-Actions) | Fork | Python | 1 | 爱奇艺会员,腾讯视频会员,哔哩哔哩漫画,中国电信,V2ex,哔咔漫画,百度贴吧自动签到 |
+| [My-Actions-1](https://github.com/danielgzd/My-Actions-1) | Fork | — | 1 | 爱奇艺会员签到抽奖,腾讯视频会员签到,哔哩哔哩签到,中国电信签到,V2ex签到,哔咔漫画签到,百度贴吧自动签到 |
+| [MyActions](https://github.com/danielgzd/MyActions) | Fork | — | 0 | 基于Github-Action实现的京东签到,已集合NobyDa和lxk0301的签到内容,只需配置一条secret即可签到 |
+| [Tieba-Cloud-Sign](https://github.com/danielgzd/Tieba-Cloud-Sign) | Fork | PHP | 0 | 百度贴吧云签到，在服务器上配置好就无需进行任何操作便可以实现贴吧的全自动签到。配合插件使用还可实现云灌水、点赞、封禁、删帖、审查等功能。注意：Gitee (原Git@osc) 仓库将不再维护，目前唯一指定的仓库为 Github。本项目没有官方交流群，如需交流可以直接使用Github的Discussions。没有商业版本，目前贴吧云签到由社区共同维护，不会停止更新（PR 通常在一天内处理）。 |
+| [Tieba_Sign-Go](https://github.com/danielgzd/Tieba_Sign-Go) | Fork | — | 0 | A faster &amp;&amp; lighter sign robot for tieba which can help you get more credit. Ported from the original php project. |
+| [V2ex-Auto-Sign](https://github.com/danielgzd/V2ex-Auto-Sign) | Fork | JavaScript | 1 | 基于github Actions 的v2ex每日自动签到 推送签到结果  |
+| [workbuddy-auto-signin](https://github.com/danielgzd/workbuddy-auto-signin) | Fork | — | 0 | 自动领取 WorkBuddy / Qoder CN 每日签到积分与成长中心全部奖励 —— Buddy 旅行礼物、派 Buddy、开盲盒、领任务、连登兑换、断登补签全覆盖。无需额外安装依赖，一句话让 AI 自动配好 Windows / macOS 定时任务，零 Token 静默运行。 |
+| [workbuddy-daily-credit](https://github.com/danielgzd/workbuddy-daily-credit) | Fork | — | 0 | WorkBuddy 每日积分自动领取（Buddy 加油站静默签到，Windows） |
+| [ZaiZaiCat-Checkin](https://github.com/danielgzd/ZaiZaiCat-Checkin) | Fork | Python | 0 | 多账号每日签到脚本,签到列表:  🚚 顺丰速运 &#124;  恩山论坛  &#124;  看雪论坛  &#124;  上海杨浦   &#124;  华润通  &#124;   鸿星尔克 &#124;   WPS签到 |
+
 ## Apple 生态与效率工具
 
 | 项目 | 类型 | 主语言 | Star | 简介 |
@@ -75,29 +99,6 @@
 | [claw-code](https://github.com/danielgzd/claw-code) | Fork | Rust | 0 | The repo is finally unlocked. enjoy the party! The fastest repo in history to surpass 100K stars ⭐. Join Discord: https://discord.gg/5TUQKqFWd Built in Rust using oh-my-codex. |
 | [idea-activate](https://github.com/danielgzd/idea-activate) | Fork | — | 0 | idea激活，2023最新IDEA激活方式，超级稳定 |
 | [kmspro](https://github.com/danielgzd/kmspro) | Fork | — | 1 | windows系统一句命令激活，office套件一句命令激活，一键搭建kms服务器，kms一键脚本，安卓Android搭建kms服务器 |
-
-## 自动化与日常脚本
-
-| 项目 | 类型 | 主语言 | Star | 简介 |
-| --- | --- | --- | ---: | --- |
-| [MyAutoScript](https://github.com/danielgzd/MyAutoScript) | 自有 | JavaScript | 0 | 把重复操作交给自动化脚本。 |
-| [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) | 自有 | Python | 0 | WorkBuddy 多账号每日签到与脱敏统计；凭据留在服务器，GitHub 仅存源码和日报 |
-| [dailycheckin](https://github.com/danielgzd/dailycheckin) | Fork | Python | 0 | 基于「Docker」/「青龙面板」/「群晖」的每日签到脚本（支持多账号）签到列表: ｜爱奇艺｜全民K歌｜有道云笔记｜百度贴吧｜Bilibili｜V2EX｜AcFun｜什么值得买｜阿里云盘｜i茅台申购｜小米运动｜百度搜索资源平台｜恩山论坛｜奥拉星｜ |
-| [JD](https://github.com/danielgzd/JD) | Fork | — | 0 | 已转战Docker。此库仅用于代码的研究学习。佛系同步大佬云库，仅用于测试云函数适配。禁止传播！ |
-| [jd-assistant](https://github.com/danielgzd/jd-assistant) | Fork | — | 0 | 京东抢购助手：包含登录，查询商品库存/价格，添加/清空购物车，抢购商品(下单)，查询订单等功能 |
-| [jd_docker](https://github.com/danielgzd/jd_docker) | Fork | Shell | 0 | 借用的github账号，仅用查看环境变量文档与教程，反馈issue使用 |
-| [jd_seckill](https://github.com/danielgzd/jd_seckill) | Fork | — | 1 | 京东茅台抢购，不支持其他商品！愿大家与黄牛站在同一个起跑线，公平的参与这场抢茅大赛。 |
-| [JD_tencent_scf](https://github.com/danielgzd/JD_tencent_scf) | Fork | JavaScript | 0 | 自用京东JS脚本，已加入助力池；支持【青龙】、【腾讯云函数】、【elecV2P】；低调使用，请勿fork！！！ |
-| [jdpro](https://github.com/danielgzd/jdpro) | Fork | JavaScript | 0 | 青龙脚本库 |
-| [My-Actions](https://github.com/danielgzd/My-Actions) | Fork | Python | 1 | 爱奇艺会员,腾讯视频会员,哔哩哔哩漫画,中国电信,V2ex,哔咔漫画,百度贴吧自动签到 |
-| [My-Actions-1](https://github.com/danielgzd/My-Actions-1) | Fork | — | 1 | 爱奇艺会员签到抽奖,腾讯视频会员签到,哔哩哔哩签到,中国电信签到,V2ex签到,哔咔漫画签到,百度贴吧自动签到 |
-| [MyActions](https://github.com/danielgzd/MyActions) | Fork | — | 0 | 基于Github-Action实现的京东签到,已集合NobyDa和lxk0301的签到内容,只需配置一条secret即可签到 |
-| [Tieba-Cloud-Sign](https://github.com/danielgzd/Tieba-Cloud-Sign) | Fork | PHP | 0 | 百度贴吧云签到，在服务器上配置好就无需进行任何操作便可以实现贴吧的全自动签到。配合插件使用还可实现云灌水、点赞、封禁、删帖、审查等功能。注意：Gitee (原Git@osc) 仓库将不再维护，目前唯一指定的仓库为 Github。本项目没有官方交流群，如需交流可以直接使用Github的Discussions。没有商业版本，目前贴吧云签到由社区共同维护，不会停止更新（PR 通常在一天内处理）。 |
-| [Tieba_Sign-Go](https://github.com/danielgzd/Tieba_Sign-Go) | Fork | — | 0 | A faster &amp;&amp; lighter sign robot for tieba which can help you get more credit. Ported from the original php project. |
-| [V2ex-Auto-Sign](https://github.com/danielgzd/V2ex-Auto-Sign) | Fork | JavaScript | 1 | 基于github Actions 的v2ex每日自动签到 推送签到结果  |
-| [workbuddy-auto-signin](https://github.com/danielgzd/workbuddy-auto-signin) | Fork | — | 0 | 自动领取 WorkBuddy / Qoder CN 每日签到积分与成长中心全部奖励 —— Buddy 旅行礼物、派 Buddy、开盲盒、领任务、连登兑换、断登补签全覆盖。无需额外安装依赖，一句话让 AI 自动配好 Windows / macOS 定时任务，零 Token 静默运行。 |
-| [workbuddy-daily-credit](https://github.com/danielgzd/workbuddy-daily-credit) | Fork | — | 0 | WorkBuddy 每日积分自动领取（Buddy 加油站静默签到，Windows） |
-| [ZaiZaiCat-Checkin](https://github.com/danielgzd/ZaiZaiCat-Checkin) | Fork | Python | 0 | 多账号每日签到脚本,签到列表:  🚚 顺丰速运 &#124;  恩山论坛  &#124;  看雪论坛  &#124;  上海杨浦   &#124;  华润通  &#124;   鸿星尔克 &#124;   WPS签到 |
 
 ## Web 与交互创作
 
