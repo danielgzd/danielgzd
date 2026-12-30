@@ -63,21 +63,21 @@ def render(snapshot, config):
     lines = ['<div align="center">', '',
         '# Hi, I’m Daniel 👋', '',
         '**把好奇心写成代码，把重复的事交给工具。**', '',
-        '在 Apple 生态、自动化与网络工具之间持续探索，',
-        '把日常遇到的小问题，做成可复用、可维护的小作品。', '',
+        '我为 Mac、iPhone 和 iPad 开发效率工具，也写脚本处理日常任务和网络配置。', '',
+        '**[个人官网](https://danielgzd.github.io/) · [软件下载](https://danielgzd.github.io/downloads) · [技术博客](https://danielgzd.github.io/blog)**', '',
         '[项目地图](docs/PROJECTS.md) · [非公开项目](docs/PRIVATE_PROJECTS.md) · [数据与口径](docs/METRICS.md) · [访问归档](docs/TRAFFIC.md) · [兴趣画像](docs/INTERESTS.md) · [更新指南](docs/MAINTENANCE.md)', '',
         '![Profile views](https://komarev.com/ghpvc/?username=danielgzd&label=PROFILE+VIEWS&color=0f766e&style=flat-square)',
         '[![每日更新](https://github.com/danielgzd/danielgzd/actions/workflows/profile.yml/badge.svg)](https://github.com/danielgzd/danielgzd/actions/workflows/profile.yml)', '',
-        '</div>', '', '## 正在构建的作品', '',
-        '> 从一个具体需求出发，让工具真正融入日常。', '']
+        '</div>', '', '## 精选项目', '',
+        '| 项目 | 用途 |', '| --- | --- |']
     by_name = {r['name']: r for r in own}
     for name in config['featured']:
         if name in by_name:
             r = by_name[name]
             desc = config['descriptions'].get(name) or r['description'] or '项目内容持续整理中。'
-            lines += [f"- **[{name}]({r['html_url']})** · {desc}"]
+            lines += [f"| **[{name}]({r['html_url']})** | {desc.replace('|', '&#124;')} |"]
     if private_snapshot:
-        lines += ['', '## 幕后也在生长的作品', '', '有些项目仍在打磨，有些服务于个人工作流。这里保留它们的开发足迹，代码继续私有。', '', '| 项目与更新记录 | 基本介绍 |', '| --- | --- |']
+        lines += ['', '## 非公开项目', '', '以下项目只展示简介和每月开发记录。', '', '| 项目与更新记录 | 基本介绍 |', '| --- | --- |']
         for project in private_projects:
             lines += [f"| [{clean(project['name'])}](docs/private-projects/{project['id']}.md) | {clean(project['description'])} |"]
         lines += ['', f"私有项目快照月份：{private_snapshot['updated_month']} · [查看完整统计与更新记录](docs/PRIVATE_PROJECTS.md)"]
