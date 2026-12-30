@@ -21,8 +21,8 @@
 
 | 项目 | 类型 | 主语言 | Star | 简介 |
 | --- | --- | --- | ---: | --- |
-| [MyAutoScript](https://github.com/danielgzd/MyAutoScript) | 自有 | JavaScript | 0 | 把重复操作交给自动化脚本。 |
-| [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) | 自有 | Python | 0 | WorkBuddy 多账号每日签到与脱敏统计；凭据留在服务器，GitHub 仅存源码和日报 |
+| [MyAutoScript](https://github.com/danielgzd/MyAutoScript) | 自有 | JavaScript | 0 | 自动执行贴吧签到等日常任务，在仓库首页查看运行结果。 |
+| [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) | 自有 | Python | 0 | 把 WorkBuddy 多账号签到结果汇总成每日账本，公开脱敏统计。 |
 | [all-api-hub](https://github.com/danielgzd/all-api-hub) | Fork | — | 0 | All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management &#124; 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理 |
 | [dailycheckin](https://github.com/danielgzd/dailycheckin) | Fork | Python | 0 | 基于「Docker」/「青龙面板」/「群晖」的每日签到脚本（支持多账号）签到列表: ｜爱奇艺｜全民K歌｜有道云笔记｜百度贴吧｜Bilibili｜V2EX｜AcFun｜什么值得买｜阿里云盘｜i茅台申购｜小米运动｜百度搜索资源平台｜恩山论坛｜奥拉星｜ |
 | [JD](https://github.com/danielgzd/JD) | Fork | — | 0 | 已转战Docker。此库仅用于代码的研究学习。佛系同步大佬云库，仅用于测试云函数适配。禁止传播！ |
@@ -46,8 +46,8 @@
 | 项目 | 类型 | 主语言 | Star | 简介 |
 | --- | --- | --- | ---: | --- |
 | [DeviceMapping](https://github.com/danielgzd/DeviceMapping) | 自有 | Swift | 0 | iOS 设备名称查询：远端更新、离线兜底，让机型适配更轻松。 |
-| [LumaCapture](https://github.com/danielgzd/LumaCapture) | 自有 | Swift | 1 | 暂无公开描述 |
-| [MarkdownTextTool](https://github.com/danielgzd/MarkdownTextTool) | 自有 | Swift | 0 | 暂无公开描述 |
+| [LumaCapture](https://github.com/danielgzd/LumaCapture) | 自有 | Swift | 1 | 在 Mac 上截图、录屏，离线也能使用。 |
+| [MarkdownTextTool](https://github.com/danielgzd/MarkdownTextTool) | 自有 | Swift | 0 | 在 iPhone、iPad 和 Mac 上编辑 Markdown，分栏预览会跟随编辑区同步滚动。 |
 | [BaiduNetdiskPlugin-macOS](https://github.com/danielgzd/BaiduNetdiskPlugin-macOS) | Fork | Objective-C | 0 | For macOS.百度网盘 破解SVIP、下载速度限制~ |
 | [ios-tiktok-ipa](https://github.com/danielgzd/ios-tiktok-ipa) | Fork | — | 0 | ios tiktok ipa抓包下载，tiktok 21.1.0 ipa 旧版本历史版本下载，免拔卡解锁 |
 | [iOSInterviewQuestions](https://github.com/danielgzd/iOSInterviewQuestions) | Fork | Swift | 0 | iOS interview questions;iOS面试题集锦（附答案）--学习qq群或 Telegram 群交流 https://github.com/ChenYilong/iOSBlog/issues/21 |
@@ -104,7 +104,7 @@
 
 | 项目 | 类型 | 主语言 | Star | 简介 |
 | --- | --- | --- | ---: | --- |
-| [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) | 自有 | TypeScript | 0 | 暂无公开描述 |
+| [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) | 自有 | TypeScript | 0 | Daniel Products 官网，集中展示独立软件、下载和开发笔记。 |
 | [github-chinese](https://github.com/danielgzd/github-chinese) | Fork | JavaScript | 0 | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
 | [paint-board](https://github.com/danielgzd/paint-board) | Fork | TypeScript | 0 | Canvas based drawing board, including free drawing, eraser, text, select, layer, undo, redo, clear, save, drag |
 | [ruoyi-vue-pro](https://github.com/danielgzd/ruoyi-vue-pro) | Fork | Java | 0 | 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue &amp; Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP 等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！ |

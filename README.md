@@ -4,8 +4,9 @@
 
 **把好奇心写成代码，把重复的事交给工具。**
 
-在 Apple 生态、自动化与网络工具之间持续探索，
-把日常遇到的小问题，做成可复用、可维护的小作品。
+我为 Mac、iPhone 和 iPad 开发效率工具，也写脚本处理日常任务和网络配置。
+
+**[个人官网](https://danielgzd.github.io/) · [软件下载](https://danielgzd.github.io/downloads) · [技术博客](https://danielgzd.github.io/blog)**
 
 [项目地图](docs/PROJECTS.md) · [非公开项目](docs/PRIVATE_PROJECTS.md) · [数据与口径](docs/METRICS.md) · [访问归档](docs/TRAFFIC.md) · [兴趣画像](docs/INTERESTS.md) · [更新指南](docs/MAINTENANCE.md)
 
@@ -14,19 +15,21 @@
 
 </div>
 
-## 正在构建的作品
+## 精选项目
 
-> 从一个具体需求出发，让工具真正融入日常。
+| 项目 | 用途 |
+| --- | --- |
+| **[LumaCapture](https://github.com/danielgzd/LumaCapture)** | 在 Mac 上截图、录屏，离线也能使用。 |
+| **[MarkdownTextTool](https://github.com/danielgzd/MarkdownTextTool)** | 在 iPhone、iPad 和 Mac 上编辑 Markdown，分栏预览会跟随编辑区同步滚动。 |
+| **[DeviceMapping](https://github.com/danielgzd/DeviceMapping)** | iOS 设备名称查询：远端更新、离线兜底，让机型适配更轻松。 |
+| **[MyAutoScript](https://github.com/danielgzd/MyAutoScript)** | 自动执行贴吧签到等日常任务，在仓库首页查看运行结果。 |
+| **[workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger)** | 把 WorkBuddy 多账号签到结果汇总成每日账本，公开脱敏统计。 |
+| **[Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP)** | Cloudflare IP 测速与优选工具。 |
+| **[proxy-rules](https://github.com/danielgzd/proxy-rules)** | 整理跨客户端的网络分流规则与配置。 |
 
-- **[DeviceMapping](https://github.com/danielgzd/DeviceMapping)** · iOS 设备名称查询：远端更新、离线兜底，让机型适配更轻松。
-- **[Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP)** · Cloudflare IP 测速与优选工具。
-- **[Cloudflare-SpeedTest-BestIP-For-iStoreOS](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP-For-iStoreOS)** · 面向 iStoreOS 场景的 Cloudflare IP 优选项目。
-- **[MyAutoScript](https://github.com/danielgzd/MyAutoScript)** · 把重复操作交给自动化脚本。
-- **[proxy-rules](https://github.com/danielgzd/proxy-rules)** · 整理跨客户端的网络分流规则与配置。
+## 非公开项目
 
-## 幕后也在生长的作品
-
-有些项目仍在打磨，有些服务于个人工作流。这里保留它们的开发足迹，代码继续私有。
+以下项目只展示简介和每月开发记录。
 
 | 项目与更新记录 | 基本介绍 |
 | --- | --- |
@@ -57,12 +60,12 @@
 | 已统计仓库合计（公开 + 私有） | 84 |
 | 自有项目合计（公开 + 私有，不含首页与 Fork） | 22 |
 | 私有项目近 365 天默认分支提交（所有作者） | 60 |
-| 近一年公开贡献 | 856 |
-| 近一年 Commit 贡献 | 834 |
+| 近一年公开贡献 | 859 |
+| 近一年 Commit 贡献 | 837 |
 | 近一年 PR / Issue / Review 贡献 | 1 / 2 / 0 |
 | 近一年有贡献的天数 | 233 |
 
-贡献快照时间：2026-12-30 14:52 UTC+8
+贡献快照时间：2026-12-30 22:28 UTC+8
 
 ![公开自有项目语言分布](assets/languages.svg)
 
@@ -86,13 +89,13 @@
 ## 最近更新
 
 - [danielgzd.github.io](https://github.com/danielgzd/danielgzd.github.io) · 2026-12-30 · TypeScript
+- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-30 · JavaScript
 - [MyAutoScript](https://github.com/danielgzd/MyAutoScript) · 2026-12-30 · JavaScript
 - [Cloudflare-SpeedTest-BestIP](https://github.com/danielgzd/Cloudflare-SpeedTest-BestIP) · 2026-12-30 · Python
 - [workbuddy-checkin-ledger](https://github.com/danielgzd/workbuddy-checkin-ledger) · 2026-12-29 · Python
-- [proxy-rules](https://github.com/danielgzd/proxy-rules) · 2026-12-29 · JavaScript
 
 ---
 
-<sub>公开数据更新于 2026-12-30 14:52 UTC+8 · 每日自动整理 · MIT License</sub>
+<sub>公开数据更新于 2026-12-30 22:28 UTC+8 · 每日自动整理 · MIT License</sub>
 
 <sub>访客徽章来自第三方，记录图片请求次数，受缓存影响，并非独立访客数。私有项目仅发布项目名称、基本介绍与月度活动，源码保持私有。</sub>
