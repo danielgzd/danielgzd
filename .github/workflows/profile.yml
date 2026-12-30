@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Use preinstalled Python (standard library only)
         shell: bash
         run: |
@@ -56,5 +56,16 @@ jobs:
           git add README.md docs/PROJECTS.md docs/INTERESTS.md docs/TRAFFIC.md docs/PRIVATE_PROJECTS.md docs/private-projects assets data
           if ! git diff --cached --quiet; then
             git commit -m '更新公开项目分类与个人统计快照'
-            git push
+            if ! git push origin HEAD:main; then
+            git fetch --no-tags origin main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$(git rev-parse HEAD^)" ]; then
+              exit 1
+            fi
+            if ! git diff --quiet HEAD^ FETCH_HEAD -- scripts/ tests/ profile.json .github/workflows/profile.yml; then
+              echo "生成配置已更新，交由新提交触发的任务生成主页。"
+              exit 0
+            fi
+            git rebase --onto FETCH_HEAD HEAD^
+            git push origin HEAD:main
+          fi
           fi
