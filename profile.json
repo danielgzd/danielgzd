@@ -1,17 +1,23 @@
 {
   "featured": [
+    "LumaCapture",
+    "MarkdownTextTool",
     "DeviceMapping",
-    "Cloudflare-SpeedTest-BestIP",
-    "Cloudflare-SpeedTest-BestIP-For-iStoreOS",
     "MyAutoScript",
+    "workbuddy-checkin-ledger",
+    "Cloudflare-SpeedTest-BestIP",
     "proxy-rules"
   ],
   "descriptions": {
     "DeviceMapping": "iOS 设备名称查询：远端更新、离线兜底，让机型适配更轻松。",
     "Cloudflare-SpeedTest-BestIP": "Cloudflare IP 测速与优选工具。",
     "Cloudflare-SpeedTest-BestIP-For-iStoreOS": "面向 iStoreOS 场景的 Cloudflare IP 优选项目。",
-    "MyAutoScript": "把重复操作交给自动化脚本。",
-    "proxy-rules": "整理跨客户端的网络分流规则与配置。"
+    "MyAutoScript": "自动执行贴吧签到等日常任务，在仓库首页查看运行结果。",
+    "proxy-rules": "整理跨客户端的网络分流规则与配置。",
+    "LumaCapture": "在 Mac 上截图、录屏，离线也能使用。",
+    "MarkdownTextTool": "在 iPhone、iPad 和 Mac 上编辑 Markdown，分栏预览会跟随编辑区同步滚动。",
+    "workbuddy-checkin-ledger": "把 WorkBuddy 多账号签到结果汇总成每日账本，公开脱敏统计。",
+    "danielgzd.github.io": "Daniel Products 官网，集中展示独立软件、下载和开发笔记。"
   },
   "overrides": {
     "DeviceMapping": "Apple 生态与效率工具",
